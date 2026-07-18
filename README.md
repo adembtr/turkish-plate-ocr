@@ -11,6 +11,11 @@ is hard-coded, so you can point it at any folder):
 The reader validates every result against the Turkish plate format
 (`^\d{2}[A-Z]{1,3}\d{2,4}$`) and reports a per-character confidence.
 
+![Annotated plate crop reading 10APL513 at 0.97 confidence](examples/sample_result.jpg)
+
+*Stage 2 output: the reading is drawn on a header band (green = valid TR format),
+with mean per-character confidence in parentheses.*
+
 ---
 
 ## Why fast-plate-ocr?
