@@ -1,0 +1,36 @@
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+*.egg-info/
+
+# Model weights (download separately, do not commit)
+*.pt
+*.pth
+*.onnx
+*.safetensors
+models/
+
+# Outputs / generated artifacts
+out/
+*_sonuc/
+crops/
+annotated/
+
+# Datasets / bulk media (keep the repo code-only)
+data/
+datasets/
+*.mp4
+*.avi
+*.zip
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/

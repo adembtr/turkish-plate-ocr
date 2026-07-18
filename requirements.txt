@@ -1,0 +1,7 @@
+# Stage 2 — plate reading (always needed)
+fast-plate-ocr[onnx]
+opencv-python
+numpy
+
+# Stage 1 — plate detection & cropping (only if you run detect_crop.py)
+ultralytics
